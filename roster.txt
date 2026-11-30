@@ -1,0 +1,33 @@
+# ANIME CROSSOVER ARENA - roster
+# One fighter per line, fields separated by |
+# id|SHORT NAME|Full name|Series|Style|Special|Ultimate|Awakening|HP|Speed|weapon|special type|colour 1|colour 2|voice set|flags
+# weapon: sword fist dagger spear gun   special type: rush orb ice wave counter
+# voice set 0-5: built-in placeholder voice (replaced by fighters/<id>/voice/*.wav if present)
+# flags: N = no cursed energy (pierces guard, 2 substitutions)  R = 7:3 ratio crits  O = overtime awakening at 30 s
+# Models: fighters/<id>/model.obj + texture.tga (see MODELS.txt). Without files a neutral test model is used.
+tanjiro|TANJIRO|Tanjiro Kamado|Demon Slayer|Sword / all-rounder|Water Wheel|Hinokami Kagura|Demon Slayer Mark|1000|7.4|sword|rush|8c232c|f29da5|0|
+nezuko|NEZUKO|Nezuko Kamado|Demon Slayer|Kicks / close range|Exploding Blood|Blood Flame Spiral|Demon Form|980|7.6|fist|rush|aa2d2a|f29e9d|2|
+zenitsu|ZENITSU|Zenitsu Agatsuma|Demon Slayer|Counter / very fast|Thunderclap and Flash|Flaming Thunder God|Sleep Mode|900|8.4|sword|rush|c94532|f2a89d|3|
+rengoku|RENGOKU|Kyojuro Rengoku|Demon Slayer|Power / long reach|Rising Scorching Sun|Ninth Form: Rengoku|Hashira Focus|1100|7.0|sword|wave|8c3b23|f2b19d|0|
+itadori|ITADORI|Yuji Itadori|Jujutsu Kaisen|Close-range combos|Divergent Fist|Black Flash Chain|Vessel Mode|1000|7.6|fist|rush|41238c|b69df2|5|
+gojo|GOJO|Satoru Gojo|Jujutsu Kaisen|Zone control|Lapse: Blue|Hollow Purple|Domain Expansion|950|7.2|fist|orb|5d2aaa|bf9df2|1|
+megumi|MEGUMI|Megumi Fushiguro|Jujutsu Kaisen|Summoner|Divine Dogs|Max Elephant|Chimera Shadow Garden|980|7.2|fist|wave|7e32c9|c89df2|2|
+sukuna|SUKUNA|Ryomen Sukuna|Jujutsu Kaisen|Aggressive / traps|Dismantle|Fire Arrow|Domain Expansion|1000|7.4|fist|wave|63238c|d19df2|1|
+toji|TOJI|Toji Fushiguro|Jujutsu Kaisen|Rushdown / weapons|Inverted Spear of Heaven|Playful Cloud Chain|Heavenly Restriction|1050|8.0|spear|rush|872aaa|da9df2|5|N
+nanami|NANAMI|Kento Nanami|Jujutsu Kaisen|Counter / precision|Ratio Technique 7:3|Collapse|Overtime|1050|7.0|sword|counter|af32c9|e39df2|4|RO
+deku|DEKU|Izuku Midoriya|My Hero Academia|All-rounder / mobile|Delaware Smash|Smash Chain|One For All 100%|1000|7.6|fist|rush|238c24|9df29e|2|
+bakugo|BAKUGO|Katsuki Bakugo|My Hero Academia|Aerial / explosive|AP Shot|Howitzer Impact|Glowing Blasts|1000|7.6|fist|orb|2aaa39|9df2a7|5|
+todoroki|TODOROKI|Shoto Todoroki|My Hero Academia|Control / ice and fire|Ice Wall|Flashfreeze Heatwave|Both Sides Unleashed|1000|7.0|fist|ice|32c954|9df2b0|2|
+allmight|ALL MIGHT|All Might|My Hero Academia|Power|Detroit Smash|United States of Smash|Muscle Form|1150|7.0|fist|rush|238c46|9df2b9|0|
+rin|RIN|Rin Okumura|Blue Exorcist|Sword / flames|Blue Flame Slash|Kurikara Inferno|Satan's Flames Unleashed|1000|7.6|sword|wave|23698c|9dd6f2|3|
+yukio|YUKIO|Yukio Okumura|Blue Exorcist|Ranged / pistols|Double Shot|Exorcism Barrage|Awakened Demon Eye|950|7.2|gun|ice|2a72aa|9dcdf2|2|
+shura|SHURA|Shura Kirigakure|Blue Exorcist|Sword / counter|Snake Fang|Seven Serpent Seal|Battle Frenzy|980|7.6|sword|counter|3276c9|9dc3f2|4|
+mephisto|MEPHISTO|Mephisto Pheles|Blue Exorcist|Trickster / teleports|Time Stop Trap|Space-Time Spell|Demon King Form|980|7.2|dagger|orb|23478c|9dbaf2|1|
+meliodas|MELIODAS|Meliodas|Seven Deadly Sins|Counter|Full Counter|Revenge Counter|Demon Mode|1000|7.4|sword|counter|8c5223|f2c39d|4|
+ban|BAN|Ban|Seven Deadly Sins|Immortal / life steal|Snatch|Fox Hunt|Immortality|1050|7.4|spear|rush|aa722a|f2cc9d|5|
+king|KING|King|Seven Deadly Sins|Ranged / floating|Chastiefol Guard|Sunflower|Fairy King Wings|900|7.0|spear|wave|c99632|f2d59d|3|
+escanor|ESCANOR|Escanor|Seven Deadly Sins|Power / time of day|Cruel Sun|Divine Sword Escanor|The One|1150|6.8|sword|orb|8c7423|f2df9d|0|
+mikey|MIKEY|Manjiro "Mikey" Sano|Tokyo Revengers|Kicks / very fast|Invincible Kick|Toman Leader Combo|Black Impulse|1100|8.0|fist|rush|8c2352|f29dc3|5|
+draken|DRAKEN|Ken "Draken" Ryuguji|Tokyo Revengers|Power / grabs|Dragon Strike|Vice-Captain Combo|Full Fighting Spirit|1200|6.9|fist|rush|aa2a56|f29dba|5|
+takemichi|TAKEMICHI|Takemichi Hanagaki|Tokyo Revengers|Endurance / never stays down|Headbutt Counter|Never Give Up|Future Sight|1150|7.0|fist|counter|c93255|f29db1|2|
+baji|BAJI|Keisuke Baji|Tokyo Revengers|Aggressive brawler|Spin Kick|First Division Rush|Wild Mode|1100|7.6|fist|rush|8c2330|f29da8|5|

@@ -1,0 +1,38 @@
+ANIME CROSSOVER ARENA - Modelle, Porträts und Stimmen einbinden
+================================================================
+
+Jeder der 26 Kämpfer hat einen Slot. Die Slot-Namen (id) stehen in roster.txt,
+z. B. tanjiro, gojo, toji, nanami, deku, rin, meliodas, mikey ...
+Ohne eigene Dateien zeigt das Spiel ein neutrales 3D-Testmodell.
+
+Ordner neben der EBOOT.PBP:
+  fighters/<id>/model.obj        3D-Modell (Pflicht für eigenes Modell)
+  fighters/<id>/texture.tga      Textur, 24/32 Bit TGA, max. 512x512 (empfohlen 128x128 oder 256x256)
+  fighters/<id>/portrait.tga     Porträt 64x64 für Auswahl und HUD (optional)
+  fighters/<id>/voice/start.wav, special.wav, ultimate.wav, hit.wav,
+                   win.wav, awakening.wav, substitution.wav
+                                 Stimmen: WAV, 16 Bit, mono, 22050 Hz (optional, einzeln möglich)
+
+Aufbau von model.obj
+  - Einheit Meter, Figur ca. 1,8 m groß. Max. 3000 Dreiecke pro Figur (PSP-Leistung).
+  - Das Modell besteht aus 11 Teilen, je eine OBJ-Gruppe ("g name" oder "o name"):
+      torso, head, arm_r_up, arm_r_low, arm_l_up, arm_l_low,
+      leg_r_up, leg_r_low, leg_l_up, leg_l_low, weapon
+  - Jedes Teil wird in seinem eigenen Koordinatensystem modelliert:
+      Ursprung = Gelenk (torso: Mitte zwischen den Schultern, head: Halsansatz,
+      Arme/Beine: Schulter, Ellbogen, Hüfte, Knie, weapon: Griff in der Hand).
+      Der Knochen zeigt nach -Y (Oberarm hängt also von 0 bis ca. -0,31 nach unten),
+      die Figur schaut nach +X, Z ist seitlich. Der Kopf liegt oberhalb (+Y) seines Ursprungs.
+  - Flächen gegen den Uhrzeigersinn von außen gesehen (Standard bei OBJ-Exporten).
+  - Texturkoordinaten (vt) beziehen sich auf texture.tga.
+  - Vorlage mit allen Teilen: fighters/_example/ (Ordner kopieren und umbenennen).
+  - Blender: Teile als getrennte Objekte mit den Namen oben, Export als OBJ
+    mit "Objects as OBJ Groups", Forward +X, Up +Y, Triangulate Faces.
+
+Animation
+  Die Teile werden vom Spiel animiert (Laufen, Kombos, Treffer, Ultimate usw.).
+  Echte Skelett-Animationen sind ein möglicher nächster Schritt.
+
+Werte und Namen
+  roster.txt neben der EBOOT.PBP: Namen, Serie, Spezialangriffe, Ultimate, Awakening,
+  Leben, Tempo, Waffe, Sonderregeln. Änderungen wirken beim nächsten Start.

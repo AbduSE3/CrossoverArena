@@ -1,0 +1,55 @@
+ANIME CROSSOVER ARENA - PSP-Prototyp (PPSSPP)
+=============================================
+
+Inhalt
+  roster.txt   Alle 26 Kämpfer mit Namen, Serie, Moves und Werten (änderbar)
+  fighters/    Slots für Modelle, Porträts und Stimmen (Anleitung: MODELS.txt)
+  src/         Spielcode in C (PSPSDK): game.c, gfx_psp.c, main_psp.c, mixer.c, assets.c
+  voice/       42 japanische Sprachansagen (WAV, 22 kHz)
+  ICON0.PNG, PIC1.PNG   Symbol und Hintergrund fuer das PSP-Menue
+  Makefile     Build-Datei fuer das PSPSDK
+  build.bat / build.sh  Bauen mit einem Klick ueber Docker
+  host/        Testumgebung fuer den PC (nicht fuer den Emulator noetig)
+  tools/       Skript, das Schriften, Untertitel, Icons und Stimmen erzeugt
+
+EBOOT.PBP bauen
+  Weg A (Windows, ohne Programmierkenntnisse):
+    1. Docker Desktop installieren und starten (docker.com)
+    2. Diesen Ordner entpacken und build.bat doppelklicken
+    3. Fertig: release\CrossoverArena\ enthaelt EBOOT.PBP und den Ordner voice
+
+  Weg B (ganz ohne Installation, ueber GitHub):
+    1. Neues GitHub-Repository anlegen und den Ordnerinhalt hochladen
+    2. Unter "Actions" laeuft der Build automatisch (Datei .github/workflows/build.yml)
+    3. Das Ergebnis "CrossoverArena-PSP" unten auf der Actions-Seite herunterladen
+
+  Weg C (mit installiertem pspdev-Toolchain):  make release
+
+In PPSSPP spielen
+  Den Ordner release/CrossoverArena komplett (EBOOT.PBP, voice, roster.txt, fighters) kopieren nach
+    PSP/GAME/CrossoverArena/
+  im Speicherordner von PPSSPP (bzw. Memory Stick). In PPSSPP unter "Spiele" starten
+  oder die EBOOT.PBP direkt ueber "Laden..." oeffnen.
+  Wichtig: Der Ordner voice muss neben EBOOT.PBP liegen, sonst gibt es keine Stimmen.
+
+Steuerung (PSP)
+  Analogstick / Steuerkreuz  Bewegen
+  Kreis                       Nahkampf-Kombo (aus der Ferne: Sprung zum Gegner)
+  Quadrat                     Fernangriff
+  Dreieck halten              Energie aufladen
+  Dreieck, dann Kreis         Spezialangriff (1 Balken)
+  Dreieck, Dreieck, Kreis     Ultimate mit Cut-in (2 Balken)
+  Kreuz                       Sprung
+  L antippen                  Dash
+  R halten                    Blocken
+  R im Treffer                Ersatz-Teleport (4 Ladungen)
+  L + Quadrat / L + Dreieck   Support 1 / Support 2
+  SELECT (unter 30 % Leben)   Awakening
+  START                       Pause
+
+Modi: VS CPU (Stufe Easy/Normal/Hard im Menue), CPU vs CPU, Training.
+Menues und Texte englisch, Stimmen japanisch mit englischen Untertiteln.
+26 Kaempfer aus sechs Serien, Teams aus 3 (Leader + 2 Supports).
+Sonderregeln: Toji durchbricht Blocks (nur 2 Ersatz-Teleports), Nanami macht beim 3. Kombo-Treffer
+50 % mehr Schaden und erwacht automatisch unter 30 Sekunden ("Overtime").
+Ohne lizenzierte Dateien zeigen alle Slots ein neutrales 3D-Testmodell und Platzhalterstimmen.
